@@ -13,4 +13,5 @@
 
 - download the logo either from facebook or other pages.
 
-- we need to "understand" the images we're getting as well. what image we put on 
+- we need to "understand" the images we're getting as well. what image we put on the hero. or we could have a skide carousel acatually
+    - normally nice looking beautiful women, if they are salons, then a 
