@@ -1,0 +1,46 @@
+# AI assistants
+.agent/
+.agents/
+.claude/
+.codex/
+.cursor/
+.mcp.json
+
+# Dependencies
+node_modules/
+lib/node_modules/
+
+# Build output
+dist/
+lib/dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+lib/coverage/
+
+# Cache
+.cache/
+lib/.cache/
+
+# Temp files
+*.tmp
+*.temp

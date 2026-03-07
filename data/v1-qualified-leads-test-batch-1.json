@@ -1,0 +1,160 @@
+{
+  "scrape_date": "2026-03-07",
+  "location": "Chattanooga, TN, USA",
+  "total_leads_scraped": 25,
+  "validated_leads": [
+    {
+      "id": "lead_001",
+      "business_name": "Dub's Place",
+      "category": "American restaurant",
+      "address": "4408 Dayton Blvd, Chattanooga, TN 37415",
+      "phone": "(423) 875-3151",
+      "rating": 4.6,
+      "reviews_count": 1150,
+      "website": null,
+      "facebook_url": "https://www.facebook.com/DubsPlaceTN/",
+      "facebook_validated": true,
+      "facebook_followers": 19400,
+      "facebook_recent_activity": true,
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "v1_qualified": true,
+      "qualification_status": "qualified",
+      "notes": "Facebook page validated with high confidence. Active posting, 19.4K followers. Single location owner-operated restaurant."
+    },
+    {
+      "id": "lead_002",
+      "business_name": "El Taxqueno",
+      "category": "Mexican restaurant",
+      "address": "3100 Cummings Hwy, Chattanooga, TN",
+      "phone": "(423) 541-7588",
+      "rating": 4.6,
+      "reviews_count": 348,
+      "website": null,
+      "facebook_url": "https://www.facebook.com/100030755876926/",
+      "facebook_validated": true,
+      "facebook_followers": 260,
+      "facebook_recent_activity": true,
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "v1_qualified": true,
+      "qualification_status": "qualified",
+      "notes": "Facebook page validated. 5.0 rating on Facebook. Appears to be single location."
+    },
+    {
+      "id": "lead_003",
+      "business_name": "Nooga Q Smokehouse Grill",
+      "category": "American restaurant",
+      "address": "301 Signal Mountain Rd, Chattanooga, TN",
+      "phone": "(423) 752-1935",
+      "rating": 4.4,
+      "reviews_count": 637,
+      "website": null,
+      "facebook_url": "https://www.facebook.com/100063462675130/",
+      "facebook_validated": true,
+      "facebook_followers": 3000,
+      "facebook_recent_activity": true,
+      "is_multi_location": false,
+      "multi_location_confidence": "low",
+      "v1_qualified": true,
+      "qualification_status": "qualified",
+      "notes": "Facebook page found via Google Search. 3K+ followers, 4.6 rating. Likely single location."
+    },
+    {
+      "id": "lead_004",
+      "business_name": "Puddles Plumbing",
+      "category": "Plumber",
+      "address": "Hixson, TN 37343",
+      "phone": "(423) 314-4789",
+      "rating": 4.3,
+      "reviews_count": 12,
+      "website": null,
+      "facebook_url": "https://www.facebook.com/puddles.plumbing/",
+      "facebook_validated": true,
+      "facebook_followers": null,
+      "facebook_recent_activity": false,
+      "facebook_last_post": "2020-03-02",
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "v1_qualified": false,
+      "qualification_status": "needs_review",
+      "notes": "Facebook page exists but last post was March 2020. No recent activity. May be inactive on social media."
+    }
+  ],
+  "ineligible_leads": [
+    {
+      "business_name": "Armando's Restaurant",
+      "reason": "multi_location",
+      "locations_found": 7,
+      "notes": "Multi-location chain with 7 locations in Tennessee. Has Facebook but skipped for V1."
+    },
+    {
+      "business_name": "Mama Yo's Soul Food",
+      "reason": "no_async_channel",
+      "notes": "No website, no Facebook page found, no Instagram profile. Phone only."
+    },
+    {
+      "business_name": "Hungry House",
+      "reason": "location_page_only",
+      "notes": "Only Instagram location page found, not a business profile."
+    },
+    {
+      "business_name": "Ankar's Hoagies 58",
+      "reason": "multi_location_suspected",
+      "notes": "Name includes '58' suggesting multiple locations. Needs investigation."
+    }
+  ],
+  "scraped_but_not_validated": [
+    {
+      "business_name": "Royal Flush Plumbing",
+      "category": "Plumber",
+      "rating": 4.3,
+      "reviews": 27,
+      "facebook_search_attempted": true,
+      "facebook_found": false,
+      "notes": "Could not find active Facebook page"
+    },
+    {
+      "business_name": "Tight Seal Plumbing LLC",
+      "category": "Plumber",
+      "rating": 4.6,
+      "reviews": 9,
+      "facebook_search_attempted": true,
+      "facebook_found": false,
+      "notes": "Facebook page may be private or deleted"
+    },
+    {
+      "business_name": "Stolpmann Plumbing Co, Inc.",
+      "category": "Plumber",
+      "rating": 4.9,
+      "reviews": 7,
+      "facebook_search_attempted": true,
+      "facebook_found": false,
+      "notes": "Facebook page may be private or deleted"
+    },
+    {
+      "business_name": "Reese Plumbing",
+      "category": "Plumber",
+      "rating": 4.0,
+      "reviews": 53,
+      "facebook_search_attempted": false,
+      "notes": "Not yet searched for Facebook"
+    },
+    {
+      "business_name": "B & B Plumbing & Heating Co",
+      "category": "Plumber",
+      "rating": 4.3,
+      "reviews": 11,
+      "facebook_search_attempted": false,
+      "notes": "Not yet searched for Facebook"
+    }
+  ],
+  "summary": {
+    "total_scraped": 25,
+    "v1_qualified_count": 3,
+    "needs_review_count": 1,
+    "ineligible_count": 4,
+    "not_validated_count": 5,
+    "qualification_rate": "12%"
+  }
+}

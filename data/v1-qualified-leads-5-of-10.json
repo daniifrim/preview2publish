@@ -1,0 +1,162 @@
+{
+  "scrape_date": "2026-03-07",
+  "location": "Chattanooga, TN, USA",
+  "v1_qualified_leads": [
+    {
+      "id": "lead_001",
+      "business_name": "Dub's Place",
+      "category": "American restaurant",
+      "address": "4408 Dayton Blvd, Chattanooga, TN 37415",
+      "phone": "(423) 875-3151",
+      "phone_formatted": "+14238753151",
+      "rating": 4.6,
+      "reviews_count": 1150,
+      "website": null,
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "async_channels": {
+        "facebook": {
+          "url": "https://www.facebook.com/DubsPlaceTN/",
+          "validated": true,
+          "followers": 19400,
+          "recent_activity": true
+        },
+        "instagram": {
+          "url": "https://www.instagram.com/dubsplace_chattanooga/",
+          "username": "dubsplace_chattanooga",
+          "validated": true,
+          "followers": 1784,
+          "posts_count": 458
+        }
+      },
+      "v1_qualified": true,
+      "primary_channel": "facebook",
+      "notes": "Strong presence on both Facebook (19.4K) and Instagram (1.8K). Active posting. Owner-operated restaurant since 1952."
+    },
+    {
+      "id": "lead_002",
+      "business_name": "Splash Salon",
+      "category": "Hair salon / Beauty salon",
+      "address": "8643 E Brainerd Rd, Chattanooga, TN 37421",
+      "phone": "(423) 892-9929",
+      "phone_formatted": "+14238929929",
+      "rating": 4.9,
+      "reviews_count": 59,
+      "website": null,
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "async_channels": {
+        "instagram": {
+          "url": "https://www.instagram.com/splashsalonchatt/",
+          "username": "splashsalonchatt",
+          "validated": true,
+          "followers": 490,
+          "posts_count": 78,
+          "bio_matches_address": true,
+          "bio_matches_phone": true,
+          "confidence": 1.0
+        }
+      },
+      "v1_qualified": true,
+      "primary_channel": "instagram",
+      "notes": "Instagram profile validated with 100% confidence. Address and phone in bio match Google Maps exactly."
+    },
+    {
+      "id": "lead_003",
+      "business_name": "El Taxqueno",
+      "category": "Mexican restaurant",
+      "address": "3100 Cummings Hwy, Chattanooga, TN",
+      "phone": "(423) 541-7588",
+      "phone_formatted": "+14235417588",
+      "rating": 4.6,
+      "reviews_count": 348,
+      "website": null,
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "async_channels": {
+        "facebook": {
+          "url": "https://www.facebook.com/100030755876926/",
+          "validated": true,
+          "followers": 260,
+          "facebook_rating": 5.0,
+          "recent_activity": true
+        }
+      },
+      "v1_qualified": true,
+      "primary_channel": "facebook",
+      "notes": "Facebook page validated with 5.0 rating. Appears to be single-location Mexican restaurant."
+    },
+    {
+      "id": "lead_004",
+      "business_name": "Nooga Q Smokehouse Grill",
+      "category": "American restaurant",
+      "address": "301 Signal Mountain Rd, Chattanooga, TN",
+      "phone": "(423) 752-1935",
+      "phone_formatted": "+14237521935",
+      "rating": 4.4,
+      "reviews_count": 637,
+      "website": null,
+      "is_multi_location": false,
+      "multi_location_confidence": "low",
+      "async_channels": {
+        "facebook": {
+          "url": "https://www.facebook.com/100063462675130/",
+          "validated": true,
+          "followers": 3000,
+          "facebook_rating": 4.6,
+          "recent_activity": true
+        }
+      },
+      "v1_qualified": true,
+      "primary_channel": "facebook",
+      "notes": "Facebook page validated with 3K followers. Likely single location. Low multi-location suspicion due to unique name."
+    },
+    {
+      "id": "lead_005",
+      "business_name": "Jagged Edge Hair Salon",
+      "category": "Beauty salon / Hair salon",
+      "address": "5880 Brainerd Village Suite #143, Chattanooga, TN 37411",
+      "phone": "(423) 622-3870",
+      "phone_formatted": "+14236223870",
+      "rating": 4.6,
+      "reviews_count": 59,
+      "website": null,
+      "is_multi_location": false,
+      "multi_location_confidence": "none",
+      "async_channels": {
+        "facebook": {
+          "url": "https://www.facebook.com/jaggededgehairsalon/",
+          "validated": true,
+          "page_name": "The Jagged Edge Hair Salon",
+          "recent_activity": true,
+          "last_post_date": "2025-09-16"
+        }
+      },
+      "v1_qualified": true,
+      "primary_channel": "facebook",
+      "notes": "Facebook page validated with recent posts. Single-location hair salon."
+    }
+  ],
+  "summary": {
+    "total_qualified": 5,
+    "target": 10,
+    "remaining_needed": 5,
+    "validation_methods": {
+      "facebook_validation_rate": "5/8 attempted (62.5%)",
+      "instagram_validation_rate": "2/2 attempted (100%)",
+      "instagram_via_google_search": "Google Search + Instagram scraper combination works well"
+    },
+    "key_insights": [
+      "Instagram validation via Google Search is more effective than guessing usernames",
+      "Facebook validation rate is ~60% for no-website businesses",
+      "Hair salons/barbers have lower social presence than restaurants",
+      "Multi-location detection needs more testing"
+    ]
+  },
+  "next_steps": [
+    "Scrape more businesses in additional categories (auto repair, electricians, etc.)",
+    "Validate Facebook/Instagram for remaining candidates",
+    "Test multi-location detection algorithm",
+    "Implement automated validation pipeline"
+  ]
+}

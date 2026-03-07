@@ -1,0 +1,104 @@
+{
+  "business": {
+    "name": "Splash! The Salon",
+    "slug": "splash-salon",
+    "category": "Hair Salon",
+    "vertical": "salon",
+    "address": "8643 E Brainerd Rd, Chattanooga, TN 37421",
+    "city": "Chattanooga",
+    "state": "TN",
+    "postal_code": "37421",
+    "phone": "(423) 892-9929",
+    "phone_formatted": "+14238929929",
+    "instagram": "@splashsalonchatt",
+    "accepting_new_clients": true,
+    "appointment_required": true
+  },
+  "hero": {
+    "headline": "Splash! The Salon",
+    "tagline": "Chattanooga's Award-Winning Hair Salon",
+    "subtext": "Voted Best of the Best • Est. 2003",
+    "cta_text": "Call to Book",
+    "cta_phone": "+14238929929"
+  },
+  "about": {
+    "paragraph": "Located in Chattanooga, Tennessee, Splash Salon has been serving the community since 2003. This locally-owned salon offers a welcoming, family-oriented atmosphere with professional stylists dedicated to helping you look and feel your best.",
+    "awards": [
+      "Voted Best of the Best Salons",
+      "Featured in Country Music Weekly",
+      "Featured in Salon Sophisticates Magazine"
+    ]
+  },
+  "services": [
+    {
+      "name": "Haircuts & Styling",
+      "description": "Professional cuts and styles for all hair types"
+    },
+    {
+      "name": "Color & Highlights",
+      "description": "Full color, highlights, and lowlights"
+    },
+    {
+      "name": "Extensions",
+      "description": "Hair extensions for added length and volume"
+    },
+    {
+      "name": "Special Occasions",
+      "description": "Prom, wedding, and event styling"
+    },
+    {
+      "name": "Blowouts",
+      "description": "Professional blowouts and styling"
+    },
+    {
+      "name": "Kids Haircuts",
+      "description": "Cuts for the whole family"
+    }
+  ],
+  "reviews": {
+    "average_rating": 4.9,
+    "total_reviews": 62,
+    "quotes": [
+      {
+        "text": "I love Splash! Everyone is so friendly and upbeat and I can always get an appointment time that fits my schedule.",
+        "source": "Yelp Review"
+      },
+      {
+        "text": "Went to Splash for the first time and saw Mr Larry. He did a great job on my cut.",
+        "source": "Yelp Review"
+      }
+    ]
+  },
+  "hours": {
+    "monday": "Closed",
+    "tuesday": "10:00 AM - 7:00 PM",
+    "wednesday": "10:00 AM - 7:00 PM",
+    "thursday": "10:00 AM - 7:00 PM",
+    "friday": "10:00 AM - 6:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed"
+  },
+  "contact": {
+    "call_to_schedule": "Please call to schedule an appointment",
+    "accepting_new_clients": true
+  },
+  "map": {
+    "address": "8643 E Brainerd Rd, Chattanooga, TN 37421",
+    "google_maps_url": "https://www.google.com/maps/place/8643+E+Brainerd+Rd,+Chattanooga,+TN+37421"
+  },
+  "images": {
+    "hero": "https://scontent-sjc6-1.cdninstagram.com/v/t39.30808-6/506017858_1310944451037836_4044888181416204461_n.jpg",
+    "gallery": [
+      "https://scontent-sjc6-1.cdninstagram.com/v/t39.30808-6/499190875_1289644266501188_8473271980051724176_n.jpg",
+      "https://scontent-sjc3-1.cdninstagram.com/v/t39.30808-6/494525143_1270678058397809_4115681421992719358_n.jpg",
+      "https://scontent-sjc6-1.cdninstagram.com/v/t39.30808-6/493992685_1270679105064371_2828221793389820416_n.jpg"
+    ]
+  },
+  "source_metadata": {
+    "sources": ["Instagram @splashsalonchatt", "Google Maps", "Yelp"],
+    "generated_at": "2026-03-07T22:25:00Z",
+    "anti_hallucination_verified": true,
+    "facts_only": true,
+    "no_invented_claims": true
+  }
+}
